@@ -1,0 +1,680 @@
+[
+ {
+  "id": "AdJO6",
+  "file": "frames/AdJO6.html",
+  "name": "Aset Daun Besar",
+  "w": 300.0
+ },
+ {
+  "id": "BTUSk",
+  "file": "frames/BTUSk.html",
+  "name": "Kartu Pernikahan",
+  "w": 240.0
+ },
+ {
+  "id": "Bi020",
+  "file": "frames/Bi020.html",
+  "name": "Header Board",
+  "w": null
+ },
+ {
+  "id": "BuwIl",
+  "file": "frames/BuwIl.html",
+  "name": "Bunga Mekar (grup animasi)",
+  "w": 360.0
+ },
+ {
+  "id": "C0NYm",
+  "file": "frames/C0NYm.html",
+  "name": "Kartu Lokasi kosong",
+  "w": 220.0
+ },
+ {
+  "id": "CUAuD",
+  "file": "frames/CUAuD.html",
+  "name": "Varian 6 / Cream Gold Frame",
+  "w": 390.0
+ },
+ {
+  "id": "D7psc",
+  "file": "frames/D7psc.html",
+  "name": "02 ORNAMEN DIVIDER (206x165)",
+  "w": null
+ },
+ {
+  "id": "DW3lV",
+  "file": "frames/DW3lV.html",
+  "name": "Photo Frames / Undangan v2 (10 Variasi)",
+  "w": 1440.0
+ },
+ {
+  "id": "DimhU",
+  "file": "frames/DimhU.html",
+  "name": "4 Mempelai",
+  "w": null
+ },
+ {
+  "id": "EvZio",
+  "file": "frames/EvZio.html",
+  "name": "03 BG PEMBUKA (375x626)",
+  "w": null
+ },
+ {
+  "id": "F4bzhf",
+  "file": "frames/F4bzhf.html",
+  "name": "Baris 1 · 1",
+  "w": null
+ },
+ {
+  "id": "FEJfQ",
+  "file": "frames/FEJfQ.html",
+  "name": "01 COVER HERO (375x844)",
+  "w": null
+ },
+ {
+  "id": "Fth9h",
+  "file": "frames/Fth9h.html",
+  "name": "Ilustrasi Animasi / Amplop Berlapis",
+  "w": 560.0
+ },
+ {
+  "id": "GXBn3",
+  "file": "frames/GXBn3.html",
+  "name": "Kartu Syar'i",
+  "w": 260.0
+ },
+ {
+  "id": "GqEWD",
+  "file": "frames/GqEWD.html",
+  "name": "13 Hadiah",
+  "w": null
+ },
+ {
+  "id": "Hd6Ca",
+  "file": "frames/Hd6Ca.html",
+  "name": "05 FOTO MEMPELAI PRIA (195x293)",
+  "w": null
+ },
+ {
+  "id": "HyqeI",
+  "file": "frames/HyqeI.html",
+  "name": "Pasangan Berdiri (faceless)",
+  "w": 520.0
+ },
+ {
+  "id": "IgPdI",
+  "file": "frames/IgPdI.html",
+  "name": "Music Button",
+  "w": 40.0
+ },
+ {
+  "id": "InS2g",
+  "file": "frames/InS2g.html",
+  "name": "Aset Percikan",
+  "w": 260.0
+ },
+ {
+  "id": "J7JVt",
+  "file": "frames/J7JVt.html",
+  "name": "Nav 12 Glass Gold",
+  "w": 376.0
+ },
+ {
+  "id": "JTHwK",
+  "file": "frames/JTHwK.html",
+  "name": "06 FOTO MEMPELAI WANITA (195x293)",
+  "w": null
+ },
+ {
+  "id": "JbU6F",
+  "file": "frames/JbU6F.html",
+  "name": "Panel Kiri",
+  "w": 1440
+ },
+ {
+  "id": "JkcPj",
+  "file": "frames/JkcPj.html",
+  "name": "Alternatif Bottom Nav",
+  "w": 390.0
+ },
+ {
+  "id": "Jvg0d",
+  "file": "frames/Jvg0d.html",
+  "name": "11 Galeri",
+  "w": null
+ },
+ {
+  "id": "KrYjO",
+  "file": "frames/KrYjO.html",
+  "name": "12 FOTO GALERI KECIL (76x115) x8",
+  "w": null
+ },
+ {
+  "id": "L18EU",
+  "file": "frames/L18EU.html",
+  "name": "18 BG PENUTUP (375x700)",
+  "w": null
+ },
+ {
+  "id": "M0UMA",
+  "file": "frames/M0UMA.html",
+  "name": "main",
+  "w": 375
+ },
+ {
+  "id": "N53YK",
+  "file": "frames/N53YK.html",
+  "name": "Kartu Project kosong",
+  "w": 220.0
+ },
+ {
+  "id": "NR5hC",
+  "file": "frames/NR5hC.html",
+  "name": "7 Acara",
+  "w": 399
+ },
+ {
+  "id": "NlDPR",
+  "file": "frames/NlDPR.html",
+  "name": "Kartu Berhasil",
+  "w": 220.0
+ },
+ {
+  "id": "O6cKL",
+  "file": "frames/O6cKL.html",
+  "name": "Kartu Tidak ditemukan",
+  "w": 220.0
+ },
+ {
+  "id": "ObdTt",
+  "file": "frames/ObdTt.html",
+  "name": "15 BG KADO DIGITAL (355x170) x2",
+  "w": null
+ },
+ {
+  "id": "PlTr4",
+  "file": "frames/PlTr4.html",
+  "name": "Kartu Santai",
+  "w": 260.0
+ },
+ {
+  "id": "PmnEm",
+  "file": "frames/PmnEm.html",
+  "name": "Nav 16 Compact Snap",
+  "w": 360.0
+ },
+ {
+  "id": "QPprU",
+  "file": "frames/QPprU.html",
+  "name": "Kartu Biasa",
+  "w": 260.0
+ },
+ {
+  "id": "QzD2a",
+  "file": "frames/QzD2a.html",
+  "name": "14 BG RSVP UCAPAN (375x377)",
+  "w": null
+ },
+ {
+  "id": "R2w9C",
+  "file": "frames/R2w9C.html",
+  "name": "Nav 13 Glass Mist",
+  "w": 376.0
+ },
+ {
+  "id": "RGcBe",
+  "file": "frames/RGcBe.html",
+  "name": "6 Hitung Mundur",
+  "w": null
+ },
+ {
+  "id": "RPJBs",
+  "file": "frames/RPJBs.html",
+  "name": "Row 1",
+  "w": null
+ },
+ {
+  "id": "RUtnK",
+  "file": "frames/RUtnK.html",
+  "name": "Baris 2 · 1",
+  "w": null
+ },
+ {
+  "id": "RcO2e",
+  "file": "frames/RcO2e.html",
+  "name": "Varian 1 / Ink Stack",
+  "w": 390.0
+ },
+ {
+  "id": "RfFvt",
+  "file": "frames/RfFvt.html",
+  "name": "div · 1",
+  "w": 375.0
+ },
+ {
+  "id": "Rmh3V",
+  "file": "frames/Rmh3V.html",
+  "name": "8 Susunan Acara",
+  "w": null
+ },
+ {
+  "id": "SOTUQ",
+  "file": "frames/SOTUQ.html",
+  "name": "Pasangan dari Belakang (faceless)",
+  "w": 520.0
+ },
+ {
+  "id": "SaX9U",
+  "file": "frames/SaX9U.html",
+  "name": "Varian 5 / Rose Watermark",
+  "w": 390.0
+ },
+ {
+  "id": "SkRbq",
+  "file": "frames/SkRbq.html",
+  "name": "Ornament Medallion",
+  "w": 390.0
+ },
+ {
+  "id": "U5W6I7",
+  "file": "frames/U5W6I7.html",
+  "name": "Nav 20 Compact Chip",
+  "w": 360.0
+ },
+ {
+  "id": "UqgNw",
+  "file": "frames/UqgNw.html",
+  "name": "Grid 50 Sections",
+  "w": null
+ },
+ {
+  "id": "VTZTj",
+  "file": "frames/VTZTj.html",
+  "name": "Kolom Undangan · 1",
+  "w": 450.0
+ },
+ {
+  "id": "VeoDJ",
+  "file": "frames/VeoDJ.html",
+  "name": "Kartu Adat",
+  "w": 260.0
+ },
+ {
+  "id": "X1v2jT",
+  "file": "frames/X1v2jT.html",
+  "name": "Base Layout / Desktop 1440",
+  "w": 1440.0
+ },
+ {
+  "id": "Y6bZK",
+  "file": "frames/Y6bZK.html",
+  "name": "Cincin (grup animasi)",
+  "w": 360.0
+ },
+ {
+  "id": "YAQyF",
+  "file": "frames/YAQyF.html",
+  "name": "Board Header",
+  "w": null
+ },
+ {
+  "id": "YRZYi",
+  "file": "frames/YRZYi.html",
+  "name": "1 Cover",
+  "w": null
+ },
+ {
+  "id": "Yg2B5",
+  "file": "frames/Yg2B5.html",
+  "name": "Kartu Check-in kosong",
+  "w": 220.0
+ },
+ {
+  "id": "Ys7n3",
+  "file": "frames/Ys7n3.html",
+  "name": "16 IKON BRANDING BANK (120x47 dan 120x39)",
+  "w": null
+ },
+ {
+  "id": "YwrFd",
+  "file": "frames/YwrFd.html",
+  "name": "Envelope (grup animasi)",
+  "w": 560.0
+ },
+ {
+  "id": "ZyfEG",
+  "file": "frames/ZyfEG.html",
+  "name": "Frame Kartouche 1:1 (Referensi + 5 Variasi)",
+  "w": 1360.0
+ },
+ {
+  "id": "a6iHR",
+  "file": "frames/a6iHR.html",
+  "name": "Header · 1",
+  "w": null
+ },
+ {
+  "id": "a96yJ",
+  "file": "frames/a96yJ.html",
+  "name": "Header · 2",
+  "w": null
+ },
+ {
+  "id": "aYN2i",
+  "file": "frames/aYN2i.html",
+  "name": "Varian 3 / Cream Ikon Emas",
+  "w": 390.0
+ },
+ {
+  "id": "bHOtV",
+  "file": "frames/bHOtV.html",
+  "name": "Nav 11 Glass Teal",
+  "w": 376.0
+ },
+ {
+  "id": "bLCcN",
+  "file": "frames/bLCcN.html",
+  "name": "Varian 2 / Ink Bar",
+  "w": 390.0
+ },
+ {
+  "id": "c4dcP",
+  "file": "frames/c4dcP.html",
+  "name": "07 BG ACARA (375x563)",
+  "w": null
+ },
+ {
+  "id": "c55q9",
+  "file": "frames/c55q9.html",
+  "name": "Kartu Galeri kosong",
+  "w": 220.0
+ },
+ {
+  "id": "cCrsb",
+  "file": "frames/cCrsb.html",
+  "name": "13 THUMBNAIL GALERI (93x139) x2",
+  "w": null
+ },
+ {
+  "id": "ckAkx",
+  "file": "frames/ckAkx.html",
+  "name": "Baris 2 · 2",
+  "w": null
+ },
+ {
+  "id": "d5PFe",
+  "file": "frames/d5PFe.html",
+  "name": "Baris 3",
+  "w": null
+ },
+ {
+  "id": "dVpJt",
+  "file": "frames/dVpJt.html",
+  "name": "2 Sambutan",
+  "w": null
+ },
+ {
+  "id": "eRqNy",
+  "file": "frames/eRqNy.html",
+  "name": "Header · 3",
+  "w": null
+ },
+ {
+  "id": "f7cftb",
+  "file": "frames/f7cftb.html",
+  "name": "5 Love Story",
+  "w": null
+ },
+ {
+  "id": "gOKAo",
+  "file": "frames/gOKAo.html",
+  "name": "Baris Kartu Variasi",
+  "w": null
+ },
+ {
+  "id": "gs04k",
+  "file": "frames/gs04k.html",
+  "name": "Kartu Syukuran",
+  "w": 240.0
+ },
+ {
+  "id": "h2Xesj",
+  "file": "frames/h2Xesj.html",
+  "name": "15 Penutup",
+  "w": null
+ },
+ {
+  "id": "h5Dmk",
+  "file": "frames/h5Dmk.html",
+  "name": "10 BG GALERI (375x1814)",
+  "w": null
+ },
+ {
+  "id": "hWiZi",
+  "file": "frames/hWiZi.html",
+  "name": "div · 2",
+  "w": null
+ },
+ {
+  "id": "i1RdW6",
+  "file": "frames/i1RdW6.html",
+  "name": "Kartu Ulang Tahun",
+  "w": 240.0
+ },
+ {
+  "id": "iJEs4",
+  "file": "frames/iJEs4.html",
+  "name": "Nav 18 Compact Underline",
+  "w": 360.0
+ },
+ {
+  "id": "ijpMA",
+  "file": "frames/ijpMA.html",
+  "name": "19 FOTO PENUTUP (174x261)",
+  "w": null
+ },
+ {
+  "id": "isrXI",
+  "file": "frames/isrXI.html",
+  "name": "16 Footer",
+  "w": null
+ },
+ {
+  "id": "jJAcO",
+  "file": "frames/jJAcO.html",
+  "name": "Nav 19 Compact Dot",
+  "w": 360.0
+ },
+ {
+  "id": "k0T9He",
+  "file": "frames/k0T9He.html",
+  "name": "section",
+  "w": 375
+ },
+ {
+  "id": "kSXls",
+  "file": "frames/kSXls.html",
+  "name": "12 RSVP",
+  "w": null
+ },
+ {
+  "id": "kuJng",
+  "file": "frames/kuJng.html",
+  "name": "08 BG LOVE STORY (375x1896)",
+  "w": null
+ },
+ {
+  "id": "laFHf",
+  "file": "frames/laFHf.html",
+  "name": "Kartu Jadwal kosong",
+  "w": 220.0
+ },
+ {
+  "id": "lgWvQ",
+  "file": "frames/lgWvQ.html",
+  "name": "Kartu Tamu kosong",
+  "w": 220.0
+ },
+ {
+  "id": "lmZSM",
+  "file": "frames/lmZSM.html",
+  "name": "Varian 7 / Ink Split Gold",
+  "w": 390.0
+ },
+ {
+  "id": "oiw88",
+  "file": "frames/oiw88.html",
+  "name": "14 Ucapan",
+  "w": 390
+ },
+ {
+  "id": "p3b4vB",
+  "file": "frames/p3b4vB.html",
+  "name": "Kolom Undangan · 2",
+  "w": null
+ },
+ {
+  "id": "pVR1e",
+  "file": "frames/pVR1e.html",
+  "name": "Kartu Hadiah kosong",
+  "w": 220.0
+ },
+ {
+  "id": "q6xeXh",
+  "file": "frames/q6xeXh.html",
+  "name": "Aset Ranting Sage",
+  "w": 300.0
+ },
+ {
+  "id": "qZFnI",
+  "file": "frames/qZFnI.html",
+  "name": "Cara pakai",
+  "w": null
+ },
+ {
+  "id": "qgROl",
+  "file": "frames/qgROl.html",
+  "name": "Baris 1 · 2",
+  "w": null
+ },
+ {
+  "id": "r888u",
+  "file": "frames/r888u.html",
+  "name": "Aset Daun Sudut",
+  "w": 380.0
+ },
+ {
+  "id": "rBBD5",
+  "file": "frames/rBBD5.html",
+  "name": "Nav 15 Glass Outline",
+  "w": 376.0
+ },
+ {
+  "id": "sT6Pi",
+  "file": "frames/sT6Pi.html",
+  "name": "Kartu Akad",
+  "w": 260.0
+ },
+ {
+  "id": "syspM",
+  "file": "frames/syspM.html",
+  "name": "17 IKON QRIS (49x49)",
+  "w": null
+ },
+ {
+  "id": "tuOVc",
+  "file": "frames/tuOVc.html",
+  "name": "Nav 17 Compact Glass",
+  "w": 360.0
+ },
+ {
+  "id": "u37SEx",
+  "file": "frames/u37SEx.html",
+  "name": "10 Dress Code",
+  "w": null
+ },
+ {
+  "id": "u5iixN",
+  "file": "frames/u5iixN.html",
+  "name": "Kartu Khitan",
+  "w": 240.0
+ },
+ {
+  "id": "u8DxJ",
+  "file": "frames/u8DxJ.html",
+  "name": "09 KARTU UNDANGAN DALAM (321x771)",
+  "w": null
+ },
+ {
+  "id": "u8hb4",
+  "file": "frames/u8hb4.html",
+  "name": "Undangan Pernikahan v2 / Lengkap 390",
+  "w": 390.0
+ },
+ {
+  "id": "vNHMp",
+  "file": "frames/vNHMp.html",
+  "name": "Base Layout / Mobile 390",
+  "w": 390.0
+ },
+ {
+  "id": "vgGim",
+  "file": "frames/vgGim.html",
+  "name": "Kartu Login",
+  "w": 220.0
+ },
+ {
+  "id": "vwGiq",
+  "file": "frames/vwGiq.html",
+  "name": "Varian 4 / Teal Emas",
+  "w": 390.0
+ },
+ {
+  "id": "w8Kb2",
+  "file": "frames/w8Kb2.html",
+  "name": "3 Kutipan",
+  "w": null
+ },
+ {
+  "id": "wgJlX",
+  "file": "frames/wgJlX.html",
+  "name": "04 BG MEMPELAI (375x1473)",
+  "w": null
+ },
+ {
+  "id": "xSPwe",
+  "file": "frames/xSPwe.html",
+  "name": "9 Lokasi",
+  "w": null
+ },
+ {
+  "id": "xXwFR",
+  "file": "frames/xXwFR.html",
+  "name": "11 FOTO GALERI BESAR (255x170) x4",
+  "w": null
+ },
+ {
+  "id": "xiKuT",
+  "file": "frames/xiKuT.html",
+  "name": "Row 2",
+  "w": null
+ },
+ {
+  "id": "z3FgP",
+  "file": "frames/z3FgP.html",
+  "name": "Nav 14 Glass Tinted",
+  "w": 376.0
+ },
+ {
+  "id": "z8B7Es",
+  "file": "frames/z8B7Es.html",
+  "name": "Merpati (generated)",
+  "w": 360.0
+ },
+ {
+  "id": "zhcwK",
+  "file": "frames/zhcwK.html",
+  "name": "Kartu Ucapan kosong",
+  "w": 220.0
+ }
+]
